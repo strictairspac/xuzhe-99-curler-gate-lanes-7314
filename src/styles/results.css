@@ -44,3 +44,36 @@
 .comparison-group th, .comparison-group td { padding: .6rem .35rem; text-align: start; vertical-align: top; overflow-wrap: anywhere; }
 .comparison-group tbody tr { border-top: 1px solid var(--line); }
 .comparison-group .pill { margin-block: .2rem; }
+
+/* 并发补录冲突裁决与签发凭证 */
+.row-pending { outline: 2px solid color-mix(in oklch, var(--warn) 55%, transparent); outline-offset: -2px; }
+.row-pending .pill { margin-left: 8px; }
+.conflict-note { font-weight: 600; }
+.conflict-link { margin: 8px 0 0; font-size: 13px; color: var(--muted); }
+.conflict-panel { margin-bottom: 1rem; border-color: color-mix(in oklch, var(--warn) 55%, var(--line)); }
+.conflict-intro { font-size: 13px; color: var(--muted); margin: 10px 0 14px; }
+.conflict-card { border: 1px solid var(--line); padding: 14px 16px; margin-top: 12px; background: var(--bg); }
+.conflict-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; margin-bottom: 10px; }
+.conflict-head small { color: var(--muted); }
+.conflict-readings { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; }
+.reading-card { border: 1px solid var(--line); padding: 10px 12px; background: var(--panel); min-width: 0; }
+.reading-card > small { color: var(--muted); display: block; margin-bottom: 8px; }
+.reading-card dl { margin: 0; display: grid; gap: 6px; }
+.reading-row { display: flex; justify-content: space-between; gap: 10px; font-size: 13px; margin: 0; }
+.reading-row dt { color: var(--muted); }
+.reading-row dd { margin: 0; font-family: var(--code); }
+.reading-row.is-diff { color: var(--warn); font-weight: 600; }
+.reading-row.is-diff dd { color: var(--fg); }
+.conflict-actions { margin-top: 12px; }
+.merge-form { margin-top: 12px; background: var(--panel-strong); }
+.conflict-banner { border: 1px solid color-mix(in oklch, var(--warn) 55%, var(--line)); padding: 10px 12px; margin: 12px 0; display: grid; gap: 6px; }
+.conflict-banner p { margin: 0; font-size: 13px; }
+.evidence-panel { margin-top: 14px; }
+.evidence-note { font-size: 13px; color: var(--muted); }
+.evidence-panel table { width: 100%; border-collapse: collapse; font-size: 13px; }
+.evidence-panel th, .evidence-panel td { padding: 8px 6px; text-align: start; border-top: 1px solid var(--line); overflow-wrap: anywhere; }
+.row-held { outline: 2px solid color-mix(in oklch, var(--warn) 45%, transparent); outline-offset: -2px; }
+.row-held .pill { margin-left: 6px; }
+.resolved-list { margin-top: 14px; border-top: 1px solid var(--line); padding-top: 10px; }
+.resolved-list h3 { margin: 0 0 6px; font-size: 14px; }
+.resolved-list ul { margin: 0; padding-left: 18px; display: grid; gap: 4px; font-size: 13px; color: var(--muted); }
